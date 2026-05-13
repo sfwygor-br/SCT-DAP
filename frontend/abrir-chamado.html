@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abrir Chamado - HelpDesk Fácil</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <div>
+        <h1>Abertura de Chamado</h1>
+        <p class="subtitle">Preencha os dados para registrar um novo atendimento técnico</p>
+      </div>
+      <a href="index.html" class="btn btn-secondary">Voltar ao início</a>
+    </header>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <form id="form-abrir-chamado">
+          <div class="form-group"><label for="solicitante">Nome do solicitante</label><input id="solicitante" type="text" required /></div>
+          <div class="form-group"><label for="contato">Contato do solicitante</label><input id="contato" type="text" required /></div>
+          <div class="form-group"><label for="setor">Setor</label><input id="setor" type="text" required /></div>
+          <div class="form-group"><label for="titulo">Título do chamado</label><input id="titulo" type="text" required /></div>
+          <div class="form-group"><label for="descricao">Descrição do problema</label><textarea id="descricao" rows="4" required></textarea></div>
+          <div class="form-group"><label for="categoria">Categoria</label><select id="categoria" required></select></div>
+          <div class="form-group"><label for="prioridade">Prioridade</label>
+            <select id="prioridade" required>
+              <option value="">Selecione</option><option value="baixa">Baixa</option><option value="media">Média</option><option value="alta">Alta</option><option value="urgente">Urgente</option>
+            </select>
+          </div>
+          <div class="actions"><button class="btn btn-primary" type="submit">Abrir chamado</button><button id="btn-limpar" class="btn btn-secondary" type="button">Limpar formulário</button></div>
+        </form>
+        <div id="mensagem-abrir-chamado" class="message hidden"></div>
+        <div id="protocolo-chamado" class="card muted hidden"></div>
+      </article>
+
+      <aside class="card info-card">
+        <h3>Como funciona?</h3>
+        <ol>
+          <li>Preencha os dados do chamado.</li>
+          <li>Envie o chamado para registro.</li>
+          <li>Guarde o número do chamado gerado.</li>
+          <li>Acompanhe o atendimento na tela de consulta.</li>
+        </ol>
+      </aside>
+    </section>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/abrir-chamado.js"></script>
+</body>
+</html>
